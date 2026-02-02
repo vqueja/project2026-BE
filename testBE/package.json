@@ -1,0 +1,24 @@
+{
+  "name": "div-stock-be",
+  "version": "1.0.0",
+  "description": "test BE only",
+  "keywords": [
+    "none"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "none"
+  },
+  "license": "ISC",
+  "author": "Victor Queja",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "none"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.5"
+  }
+}
